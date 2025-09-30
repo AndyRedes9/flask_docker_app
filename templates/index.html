@@ -1,0 +1,24 @@
+<!--index.html-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Información del sistema (Flask)</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v=1) }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Información del sistema (Flask)</h1>
+
+    <h2>Básico</h2>
+    <ul>
+      <li><strong>Fecha:</strong> {{ fecha }}</li>
+      <li><strong>Hora:</strong> {{ hora }}</li>
+      <li><strong>Usuario:</strong> {{ usuario }}</li>
+      <li><strong>Carpeta HOME:</strong> {{ home }}</li>
+      <li><strong>Ruta de ejecución (cwd):</strong> {{ cwd }}</li>
+      <li><strong>Sistema operativo:</strong> {{ so }}</li>
+    </ul>
+  </div>
+</body>
+</html>

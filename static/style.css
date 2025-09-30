@@ -1,0 +1,26 @@
+/* Paleta rosita */
+body {
+  background: #ffeef6;               /* rosa muy claro */
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: #4a2c35;                    /* contraste */
+}
+.container {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 24px 28px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+h1 { color: #b83265; }
+h2 { color: #d94f70; margin-top: 24px; }
+ul {
+  background: #ffd6e8;               /* panel rosa pastel */
+  border: 1px solid #f5a9c4;
+  border-radius: 10px;
+  padding: 14px 18px;
+  list-style: none;
+}
+li { margin: 6px 0; }
+strong { color: #8e1c4c; }
